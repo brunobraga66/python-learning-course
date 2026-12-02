@@ -14,8 +14,8 @@ The main objective is to develop strong programming fundamentals, improve logica
 |---|---|---|
 | 01 | Python Fundamentals | Completed |
 | 02 | Conditions | Completed |
-| 03 | Loops | In Progress |
-| 04 | Data Structures | Pending |
+| 03 | Loops | Completed |
+| 04 | Data Structures | In Progress |
 | 05 | Functions | Pending |
 | 06 | Error Handling | Pending |
 | 07 | Object-Oriented Programming | Pending |
