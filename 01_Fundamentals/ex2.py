@@ -14,7 +14,7 @@
 #
 # str, int, float, bool
 
-name = "Bruno"
+name = "Alex"
 age = 28
 height = 1.74
 profession = "Robot Programmer"
