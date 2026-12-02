@@ -13,7 +13,7 @@
 n1 = int(input("Choose first number: "))
 n2 = int(input("Choose second number: "))
 
-if  n2 == 0:
+if n2 == 0:
     result = "Cannot divide by zero"
 else:
     result = n1 / n2
