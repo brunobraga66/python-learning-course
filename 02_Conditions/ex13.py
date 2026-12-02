@@ -8,7 +8,7 @@
 # Negative
 #
 # HINT
-#
+# 
 # if / elif / else
 
 number = int(input("Choose a number: "))
