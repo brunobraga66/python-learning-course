@@ -12,3 +12,17 @@
 #
 # Loop and accumulator
 
+PRODUCTION_HOURS: int = 8
+
+total: int = 0
+
+# Ask for hourly production
+for hour in range(1, PRODUCTION_HOURS + 1):
+    parts: int = int(input(f"Parts produced in hour {hour}: "))
+    total += parts
+
+# Calculate average production
+average: float = total / PRODUCTION_HOURS
+
+print(f"Total: {total}\n"
+      f"Average: {average:.1f}")

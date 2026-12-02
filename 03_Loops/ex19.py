@@ -13,3 +13,7 @@
 #
 # for loop
 
+askNumber = int(input("Insert a number: "))
+
+for number in range(1,11):
+    print(f"{askNumber} x {number} = {askNumber*number}")
