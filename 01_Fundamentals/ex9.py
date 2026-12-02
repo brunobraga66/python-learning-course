@@ -2,11 +2,11 @@
 # Calculate the production capacity of an automated machine using its cycle time and available production hours.
 # 
 # Expected output:
-# Machine name: ST50
+# Machine name: Machine A
 # Cycle time (seconds): 45
 # Production hours: 8
 # 
-# Machine: ST50
+# Machine: Machine A
 # Parts per hour: 80
 # Total parts produced: 640
 
