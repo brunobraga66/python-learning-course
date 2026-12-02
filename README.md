@@ -4,7 +4,7 @@ A structured, hands-on Python learning journey, from programming fundamentals to
 
 ## About
 
-This repository documents my progress learning Python through practical exercises, problem-solving, challenges and real-world projects.
+This repository will help in your progress learning Python through practical exercises, problem-solving, challenges and real-world projects.
 
 The main objective is to develop strong programming fundamentals, improve logical thinking and follow professional coding practices.
 
