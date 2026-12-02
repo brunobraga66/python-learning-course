@@ -1,12 +1,17 @@
 # Exercise 08 — Time converter
-# Ask the user for a total number of seconds and convert it into hours, minutes and remaining seconds.
-# 
-# Expected output:
-# Enter seconds: 7385
-# 
+#
+# Convert a nonnegative integer number of seconds into hours, minutes and remaining seconds.
+#
+# EXAMPLE INPUT / OUTPUT
+#
+# Seconds: 7385
 # Hours: 2
 # Minutes: 3
 # Seconds: 5
+#
+# HINT
+#
+# // and %
 
 total_Seconds = int(input("Enter seconds: "))
 

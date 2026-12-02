@@ -1,14 +1,19 @@
 # Exercise 07 — Salary calculator
-# Ask the user for their hourly rate, hours worked and tax percentage. Calculate their gross salary, deductions and net salary.
-# 
-# Expected output:
+#
+# Read hourly rate, hours worked and tax percentage. Calculate gross salary, deductions and net salary. This is simplified payroll.
+#
+# EXAMPLE INPUT / OUTPUT
+#
 # Hourly rate: 15
 # Hours worked: 160
 # Tax percentage: 20
-# 
 # Gross salary: 2400.00 EUR
 # Deductions: 480.00 EUR
 # Net salary: 1920.00 EUR
+#
+# HINT
+#
+# float(); format with :.2f; tax fraction = percentage / 100
 
 hourRate = float(input("Hourly rate: "))
 workedHours = float(input("Hours worked: "))

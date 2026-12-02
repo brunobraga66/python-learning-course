@@ -1,30 +1,18 @@
-# Exercise 10.1 — Robot movement duration
-# Before moving on to conditions, I want you to extend your existing program.
-# 
-# Requirements:
-# - Keep the existing distance calculation.
-# - Ask the user for the robot's linear speed in mm/s.
-# - Calculate the theoretical movement duration.
-# - Display both results with two decimal places.
-# 
-# Where:
-# - \(t\) = movement duration (s)
-# - \(d\) = distance (mm)
-# - \(v\) = velocity (mm/s)
-# 
-# Expected terminal output:
-# Initial X: 100
-# Initial Y: 200
-# Initial Z: 300
-# 
-# Final X: 400
-# Final Y: 600
-# Final Z: 300
-# 
-# Robot speed (mm/s): 250
-# 
+# Exercise 11 — Robot movement duration (10.1)
+#
+# Extend exercise 10 by reading positive linear speed in mm/s. Calculate theoretical duration at constant speed, ignoring acceleration and deceleration.
+#
+# EXAMPLE INPUT / OUTPUT
+#
+# Initial XYZ: 100, 200, 300
+# Final XYZ: 400, 600, 300
+# Robot speed: 250
 # Distance: 500.00 mm
 # Movement duration: 2.00 s
+#
+# HINT
+#
+# Time = distance / speed; :.2f
 
 import math
 

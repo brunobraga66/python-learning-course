@@ -1,15 +1,18 @@
 # Exercise 09 — Industrial production calculator
-# Calculate the production capacity of an automated machine using its cycle time and available production hours.
-# 
-# Expected output:
-# Machine name: Machine A
-# Cycle time (seconds): 45
-# Production hours: 8
-# 
+#
+# Read machine name, cycle time in seconds and available production hours. Calculate whole parts per hour and total whole parts, assuming continuous production.
+#
+# EXAMPLE INPUT / OUTPUT
+#
 # Machine: Machine A
+# Cycle time: 45
+# Production hours: 8
 # Parts per hour: 80
 # Total parts produced: 640
-
+#
+# HINT
+#
+# 3600 seconds per hour; round down each capacity independently
 
 machine_Name = input("Machine: ")
 cycle_Time = int(input("Cycle time: "))

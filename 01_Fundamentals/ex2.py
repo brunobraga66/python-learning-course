@@ -1,14 +1,18 @@
 # Exercise 02 — Variables
-# Create variables to store your name, age, height, profession and whether you are employed.
-
-# Display all the variables in the terminal.
-
-# Expected output:
-# Name: Bruno
+#
+# Store a name, age, height, profession and employment status in variables. Print each value.
+#
+# EXAMPLE INPUT / OUTPUT
+#
+# Name: Alex
 # Age: 28
 # Height: 1.74
 # Profession: Robot Programmer
 # Employed: True
+#
+# HINT
+#
+# str, int, float, bool
 
 name = "Bruno"
 age = 28

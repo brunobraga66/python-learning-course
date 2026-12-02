@@ -1,9 +1,17 @@
-#Exercise 01 — Hello World
+# Exercise 01 — Hello World
 #
-# Display "Hello, World!"
-# Display your name.
-# Display your age.
-# Display your profession.
+# Print four lines: Hello, World!, your name, age and profession.
+#
+# EXAMPLE INPUT / OUTPUT
+#
+# Hello, World!
+# My name is Alex.
+# I am 28 years old.
+# I am a robot programmer.
+#
+# HINT
+#
+# print()
 
 print("Hello, World!")
 print("My name is Bruno")

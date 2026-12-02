@@ -1,13 +1,17 @@
 # Exercise 03 — User input
-# Ask the user to enter their name, age and country. Display a sentence combining all three values.
-# 
-# Expected output:
-# Enter your name: Bruno
+#
+# Ask for a name, age and country. Combine the values in one sentence.
+#
+# EXAMPLE INPUT / OUTPUT
+#
+# Enter your name: Alex
 # Enter your age: 28
 # Enter your country: Portugal
-# 
-# Hello Bruno! You are 28 years old and live in Portugal.
-
+# Hello Alex! You are 28 years old and live in Portugal.
+#
+# HINT
+#
+# input(), f-strings
 
 name: str = input("Enter your name: ")
 age: int =input("Enter your age: ")

@@ -1,17 +1,16 @@
 # Exercise 05 — Temperature converter
-# Ask the user for a temperature in Celsius and convert it to Fahrenheit and Kelvin.
 #
-# Formulas:
+# Read Celsius and convert to Fahrenheit and Kelvin. F = C * 9/5 + 32; K = C + 273.15.
 #
-# F=C\times\frac{9}{5}+32
+# EXAMPLE INPUT / OUTPUT
 #
-# K=C+273.15
-#
-# Expected output:
-# Enter temperature in Celsius: 25
-#
+# Celsius: 25
 # Fahrenheit: 77.0
 # Kelvin: 298.15
+#
+# HINT
+#
+# Arithmetic operators
 
 userInput = float(input("Enter temperature in Celsius: "))
 

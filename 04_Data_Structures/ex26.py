@@ -1,10 +1,14 @@
-# Store XYZ in a tuple and unpack the three values.
-# 
+# Exercise 26 — Inventory dictionary
+#
+# Store part IDs and quantities. Allow a lookup and report missing IDs.
+#
 # EXAMPLE INPUT / OUTPUT
-# 
-# Position: (100, 200, 300)
-# X: 100; Y: 200; Z: 300
-# 
+#
+# A101: 12
+# Lookup: A101
+# Quantity: 12
+#
 # HINT
-# 
-# Tuple unpacking
+#
+# dict, get()
+
