@@ -3,7 +3,7 @@
 # Print four lines: Hello, World!, your name, age and profession.
 #
 # EXAMPLE INPUT / OUTPUT
-#
+# 
 # Hello, World!
 # My name is Alex.
 # I am 28 years old.
