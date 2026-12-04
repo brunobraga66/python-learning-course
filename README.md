@@ -25,7 +25,7 @@ Python is my starting point for developing strong programming habits and turning
 
 ## 📘 Practice workbook
 
-The [original PDF workbook (exercises 01–44)](./Python_Practice_Workbook.pdf) contains the original 44 exercises in English, with expected outputs and hints. It can be downloaded for offline practice. All industrial scenarios use fictional data for educational purposes; they are not production or safety-control software.
+[**Download the modern 100-exercise PDF workbook**](./Python_Practice_Workbook.pdf) — 103 A4 pages in English, with a clickable module index, one exercise per page, hints and expected results where provided, space for tests and notes, 10 Full Projects, and a resource guide. Download the [repository ZIP](https://github.com/brunobraga66/python-learning-course/archive/refs/heads/main.zip) to study offline with the supplied sample inputs.
 
 ## 🗺️ Course roadmap
 
@@ -259,8 +259,6 @@ Keep `exercises/` unchanged and write your code in the matching file under `solu
 ## 📦 Resources
 
 [Download sample input files](./resources/) for file-based exercises. Run from the repository root or pass the input path explicitly. The final chapter (91–100) contains complete projects with deliverables and acceptance checks.
-
-The existing PDF covers exercises 01–44; the expanded online course contains all 100.
 
 ## 🌐 My learning series
 
