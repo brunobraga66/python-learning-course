@@ -169,7 +169,7 @@ On Linux or macOS, use `python3` if `python` is unavailable. Each exercise runs 
 | :--- | :--- | :--- |
 | 🐍 Python | **You are here** | Programming fundamentals and scripting |
 | 💜 C# | [C# Learning Course](https://github.com/brunoraga/csharp-learning-course) | .NET and object-oriented programming |
-| 🦀 Rust | Planned | Ownership, reliability and systems programming |
+| 🦀 Rust | [Rust Learning Course](https://github.com/brunoraga/rust-learning-course) | Ownership, reliability and systems programming |
 
 ---
 
