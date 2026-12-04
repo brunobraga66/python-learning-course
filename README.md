@@ -29,17 +29,17 @@ The [complete PDF workbook](./Python_Practice_Workbook.pdf) contains 44 exercise
 
 ## 🗺️ Course roadmap
 
-| Module | Topics | Exercises | Progress |
-| :--- | :--- | :---: | :--- |
-| 🧱 [01 · Fundamentals](./01_Fundamentals/) | Variables, input, arithmetic and formatting | 01–11 | ✅ Completed |
-| 🔀 [02 · Conditions](./02_Conditions/) | Decisions, comparisons and validation | 12–17 | ✅ Completed |
-| 🔁 [03 · Loops](./03_Loops/) | Iteration, counters and accumulators | 18–22 | ✅ Completed |
-| 📦 [04 · Data Structures](./04_Data_Structures/) | Lists, tuples and dictionaries | 23–27 | 🚧 In progress |
-| 🧩 [05 · Functions](./05_Functions/) | Reusable functions and parameters | 28–31 | ⬜ To do |
-| 🛡️ [06 · Error Handling](./06_Error_Handling/) | Robust inputs and exceptions | 32–34 | ⬜ To do |
-| 🤖 [07 · Object-Oriented Programming](./07_OOP/) | Classes, state and polymorphism | 35–37 | ⬜ To do |
-| 📁 [08 · File Handling](./08_File_Handling/) | Text, CSV and JSON | 38–40 | ⬜ To do |
-| 🚀 [09 · Modules & Projects](./09_Modules_and_Projects/) | Reusable code and terminal applications | 41–44 | ⬜ To do |
+| Module | Topics | Exercises |
+| :--- | :--- | :---: |
+| 🧱 [01 · Fundamentals](./01_Fundamentals/) | Variables, input, arithmetic and formatting | 01–11 |
+| 🔀 [02 · Conditions](./02_Conditions/) | Decisions, comparisons and validation | 12–17 |
+| 🔁 [03 · Loops](./03_Loops/) | Iteration, counters and accumulators | 18–22 |
+| 📦 [04 · Data Structures](./04_Data_Structures/) | Lists, tuples and dictionaries | 23–27 |
+| 🧩 [05 · Functions](./05_Functions/) | Reusable functions and parameters | 28–31 |
+| 🛡️ [06 · Error Handling](./06_Error_Handling/) | Robust inputs and exceptions | 32–34 |
+| 🤖 [07 · Object-Oriented Programming](./07_OOP/) | Classes, state and polymorphism | 35–37 |
+| 📁 [08 · File Handling](./08_File_Handling/) | Text, CSV and JSON | 38–40 |
+| 🚀 [09 · Modules & Projects](./09_Modules_and_Projects/) | Reusable code and terminal applications | 41–44 |
 
 **Current focus:** Data structures — building on fundamentals, conditions and loops.
 
