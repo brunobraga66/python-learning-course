@@ -1,0 +1,5 @@
+INFO Start
+ERROR Sensor fault
+WARN Cycle delay
+INFO Reset
+ERROR Timeout

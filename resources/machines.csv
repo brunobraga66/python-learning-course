@@ -1,0 +1,4 @@
+machine_id,name,cycle_seconds
+A,Machine A,45
+B,Machine B,60
+C,Machine C,30
